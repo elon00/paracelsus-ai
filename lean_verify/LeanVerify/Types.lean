@@ -1,12 +1,6 @@
+-- Grounded in paracelsus-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=PARACELSUS)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def paracelsus_aiInitialPrice : Nat := 100000
+def paracelsus_aiSlope : Nat := 10
+def paracelsus_aiDecimals : Nat := 9
 end LeanVerify
